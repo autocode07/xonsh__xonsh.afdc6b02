@@ -1,0 +1,10 @@
+cloud_sptheme
+numpydoc
+Sphinx
+prompt_toolkit
+pygments
+ply
+psutil
+ipykernel
+matplotlib
+doctr
